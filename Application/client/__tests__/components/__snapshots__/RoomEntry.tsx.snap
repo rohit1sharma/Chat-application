@@ -1,0 +1,75 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RoomEntry RoomEntry not selected 1`] = `
+<DocumentFragment>
+  <div
+    class="flex pt-2 pl-3 pr-3 cursor-pointer"
+  >
+    <div
+      class="flex-1 flex min-w-0 p-4 rounded-lg"
+    >
+      <div
+        class="pr-3 flex flex-col justify-center"
+      >
+        <div
+          class="MuiAvatar-root MuiAvatar-circular MuiAvatar-colorDefault css-1lyf849-MuiAvatar-root"
+        >
+          M
+        </div>
+      </div>
+      <div
+        class="flex-1 flex flex-col min-w-0"
+      >
+        <p
+          class="m-0 font-bold pb-2"
+          data-testid="room-name"
+        >
+          My Room
+        </p>
+        <p
+          class="m-0 overflow-hidden text-ellipsis whitespace-nowrap"
+        >
+          What happened?
+        </p>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
+
+exports[`RoomEntry RoomEntry selected 1`] = `
+<DocumentFragment>
+  <div
+    class="flex pt-2 pl-3 pr-3 cursor-pointer"
+  >
+    <div
+      class="flex-1 flex min-w-0 p-4 rounded-lg"
+    >
+      <div
+        class="pr-3 flex flex-col justify-center"
+      >
+        <div
+          class="MuiAvatar-root MuiAvatar-circular MuiAvatar-colorDefault css-1lyf849-MuiAvatar-root"
+        >
+          M
+        </div>
+      </div>
+      <div
+        class="flex-1 flex flex-col min-w-0"
+      >
+        <p
+          class="m-0 font-bold pb-2"
+          data-testid="room-name"
+        >
+          My Room
+        </p>
+        <p
+          class="m-0 overflow-hidden text-ellipsis whitespace-nowrap"
+        >
+          What happened?
+        </p>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;
